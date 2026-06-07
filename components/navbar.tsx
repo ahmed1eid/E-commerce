@@ -128,7 +128,7 @@ export default function Navbar() {
                 <div className="mt-8 border-t border-zinc-700 pt-4">
                   <div className="flex justify-between text-white">
                     <span>Total</span>
-                    <span className="text-xl font-bold">"${total().toFixed(2)}"</span>
+                    <span className="text-xl font-bold">${total.toFixed(2)}</span>
                   </div>
                   <button className="mt-4 w-full rounded-full bg-white py-4 font-bold text-black">
                     Checkout
